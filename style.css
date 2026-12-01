@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d16;
+    color: #e8eef8;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.dashboard {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.topo {
+    margin-bottom: 30px;
+}
+
+.topo h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.topo h1 span {
+    color: #38a3ff;
+}
+
+.topo p {
+    color: #8997aa;
+    margin-top: 8px;
+}
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #111a28;
+    padding: 22px;
+    border: 1px solid #202d40;
+    border-radius: 14px;
+}
+
+.card p {
+    color: #8b9bb1;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: 24px;
+    color: #38a3ff;
+}
+
+.lancamento,
+.grafico,
+.historico {
+    background: #111a28;
+    padding: 25px;
+    border: 1px solid #202d40;
+    border-radius: 14px;
+    margin-bottom: 22px;
+}
+
+section h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.lancamento label {
+    display: block;
+    color: #9eacc0;
+    margin: 15px 0 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    background: #080d16;
+    border: 1px solid #29384d;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #38a3ff;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #147de0;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2996ff;
+}
+
+.linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 5px;
+    border-bottom: 1px solid #253146;
+}
+
+.positivo {
+    color: #28d98b;
+}
+
+.negativo {
+    color: #ff5e70;
+}
+
+.acoes button {
+    width: auto;
+    padding: 8px 12px;
+    margin: 0 0 0 5px;
+    font-size: 12px;
+}
+
+.btn-excluir {
+    background: #9d3342;
+}
+
+.btn-editar {
+    background: #264a72;
+}
+
+canvas {
+    max-height: 350px;
+}
+
+@media (max-width: 800px) {
+    body {
+        padding: 15px;
+    }
+
+    .indicadores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .indicadores {
+        grid-template-columns: 1fr;
+    }
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+    .linha {
+        flex-wrap: wrap;
+    }
+}
